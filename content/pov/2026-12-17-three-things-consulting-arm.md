@@ -45,7 +45,7 @@ The arithmetic is simple. One loop fully owned by the customer in 90 days beats 
 
 **What this costs us and what it buys you.**
 
-The costs are real. Narrow scope loses deals to firms promising a transformation programme. Naming one human rules out the prospects whose sign-off is committee-shaped. Publishing the plan means being held to it.
+The costs are real. Narrow scope loses deals to firms selling a wider programme. Naming one human rules out the prospects whose sign-off is committee-shaped. Publishing the plan means being held to it.
 
 What it buys you is a fixed number and a fixed end date. The Loop Pilot is $150,000, fixed fee, 90 days, one loop, one measurable outcome. No day-rate creep, no change-order theatre, and a cutover date that does not move because somebody found more scope.
 
