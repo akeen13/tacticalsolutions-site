@@ -50,7 +50,7 @@ Now the second composite, shorter. Different night, different shape.
 
 One host authenticating to six machines in ninety seconds. None of them its usual targets. The system takes C, not B. Containment would have been wrong here: the host is the payroll batch runner and it is Thursday night. Isolate it and you wake somebody at 11pm Friday to unfreeze a month of payroll. Escalation with the packet costs the on-call five minutes and no goodwill.
 
-That's the distinction people miss about this class of system. Autonomy isn't "let it rip." It's a small number of dispositions, held explicitly, chosen against evidence, and reversible inside a window the on-call controls.
+That's the distinction people miss about this class of system. Autonomy here means a small number of dispositions, held explicitly, chosen against evidence, and reversible inside a window the on-call controls. Not "let it rip".
 
 Three numbers tell you whether any of this is working:
 
