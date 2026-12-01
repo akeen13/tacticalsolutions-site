@@ -51,4 +51,4 @@ Two numbers would tell you whether it worked: median hours from capture to a rou
 
 That is what Weft PocketQS is: capture at the machine in under 60 seconds, no form, no tray, no spreadsheet, the CAPA drafted from the record, and the trail current because the system runs. It is pre-design-partner. The first cohort is what is open, and the walkthrough is 20 minutes on your own data.
 
-If you run quality at a multi-site contract manufacturer and this trace looks like your Tuesday, reply. Same if you run it anywhere the paperwork is beating you. That is the whole ask.
+If you run quality at an IATF-certified automotive manufacturer and this trace looks like your Tuesday, reply. Same if you run it anywhere the paperwork is beating you. That is the whole ask.
